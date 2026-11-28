@@ -1,0 +1,419 @@
+/* Velvet exhibition theme: visual overrides only.
+   Keep the original game layout, SVG geometry and gesture surfaces intact. */
+
+.velvet-theme .hero-description,
+.velvet-theme .art-note,
+.velvet-theme .welcome-copy > p,
+.velvet-theme .record-chip,
+.velvet-theme .sample-column > p,
+.velvet-theme .board-column > p,
+.velvet-theme .window-heading > p,
+.velvet-theme .workshop-heading > p {
+  color: #e6d7c1;
+}
+
+.velvet-theme .guide-ticket b,
+.velvet-theme .welcome-guide b,
+.velvet-theme .parts-column h2,
+.velvet-theme .palette h2 {
+  color: #54232b;
+}
+
+.velvet-theme .guide-ticket small,
+.velvet-theme .welcome-guide small,
+.velvet-theme .power-banner span,
+.velvet-theme .result-stats span,
+.velvet-theme .paper-dialog p,
+.velvet-theme #finished p,
+.velvet-theme #lighting p {
+  color: #5f5146;
+}
+
+.velvet-theme .guide-ticket > b {
+  color: #98703b;
+}
+
+.velvet-theme .hud span,
+.velvet-theme .stat-caption {
+  color: #d9c49f;
+}
+
+.velvet-theme .hud strong,
+.velvet-theme .score-stat strong,
+.velvet-theme .best-stat strong,
+.velvet-theme .record-chip b,
+.velvet-theme #topic-title {
+  color: #f0dfbd;
+}
+
+.velvet-theme .hud small {
+  color: #d0b37d;
+}
+
+.velvet-theme .timer-stat.urgent strong {
+  color: #ffb7a0;
+}
+
+.velvet-theme .final-score,
+.velvet-theme .result-stats b {
+  color: #7a2830;
+}
+
+.velvet-theme .final-score small {
+  color: #8b7352;
+}
+
+.velvet-theme .result-stats,
+.velvet-theme .feedback,
+.velvet-theme .bonus-guide {
+  border-color: #a4824b80;
+}
+
+.velvet-theme .power-track,
+.velvet-theme .time-track,
+.velvet-theme .melt-meter,
+.velvet-theme .progress-track {
+  background: #c7aa7440;
+}
+
+.velvet-theme .power-track i,
+.velvet-theme .time-track i,
+.velvet-theme .progress-track i {
+  background: var(--velvet-gold, #c79a4a);
+}
+
+.velvet-theme .melt-meter i {
+  background: #d7e4de;
+}
+
+.velvet-theme .snow-target.bonus .melt-meter i {
+  background: #e2bc6c;
+}
+
+.velvet-theme .snow-target.coal .melt-meter i {
+  background: #89958f;
+}
+
+.velvet-theme .snow-target.urgent .melt-meter i {
+  background: #e7a087;
+}
+
+.velvet-theme .game-toast {
+  color: #f0dfc0;
+  background: var(--velvet-navy, #04172f);
+  background-image: var(--velvet-bg-blue);
+  background-size: cover;
+  background-position: center;
+  border-color: #b58e50aa;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px #0000004d;
+}
+
+.velvet-theme .streak,
+.velvet-theme .streak small,
+.velvet-theme .play-hint,
+.velvet-theme .throw-zone-label {
+  color: #ead9b9;
+  text-shadow: 0 2px 4px #020e1f;
+}
+
+.velvet-theme .streak b,
+.velvet-theme .record-chip svg,
+.velvet-theme .power-banner > svg {
+  color: #d2ad67;
+}
+
+.velvet-theme .throw-zone {
+  background: #e8d9bb0b;
+  border-color: #d1ad6ca6;
+}
+
+/* Quiz: retain the green/right and burgundy/wrong semantics. */
+.velvet-theme .topic-card,
+.velvet-theme .answer-btn {
+  color: #3b2828;
+  border-color: #ae8b53;
+  border-radius: 11px;
+  background-color: var(--velvet-cream, #e6d4b8);
+  background-image: var(--velvet-cloth-cream);
+  background-size: cover;
+  background-position: center;
+  box-shadow: inset 0 0 0 1px #f6e8cc66, 0 3px 9px #110a1526;
+}
+
+.velvet-theme .topic-card small {
+  color: #665748;
+}
+
+.velvet-theme .topic-card:hover,
+.velvet-theme .answer-btn:hover:not(:disabled) {
+  background-color: #f0dfbf;
+  border-color: #d3ad66;
+  box-shadow: inset 0 0 0 1px #ecd3a1, 0 4px 11px #140c182e;
+}
+
+.velvet-theme .answer-letter {
+  color: #7a562f;
+  border-color: #a9844d;
+  background: #f2e3c457;
+}
+
+.velvet-theme .answer-btn.correct {
+  color: #f0e1c5;
+  border-color: #bda46a;
+  background-color: var(--velvet-green, #003724);
+  background-image: var(--velvet-bg-green);
+}
+
+.velvet-theme .answer-btn.wrong {
+  color: #f5ddcb;
+  border-color: #cc9977;
+  background-color: var(--velvet-burgundy, #740008);
+  background-image: var(--velvet-cloth-burgundy);
+}
+
+.velvet-theme .answer-btn.correct .answer-letter,
+.velvet-theme .answer-btn.wrong .answer-letter {
+  color: #f4e1bf;
+  border-color: #d6b673;
+  background: #00000029;
+}
+
+.velvet-theme .quiz-progress li {
+  color: #d6c39d;
+  border-color: #a58a587d;
+}
+
+.velvet-theme .quiz-progress li + li::before {
+  background: #ac8c586b;
+}
+
+.velvet-theme .quiz-progress li[aria-current=step] {
+  color: #f5e3bf;
+  border-color: #d7b570;
+  box-shadow: 0 0 0 3px #d7b57016;
+}
+
+.velvet-theme .quiz-progress li.correct,
+.velvet-theme .result-marks span {
+  color: #f1e1be;
+  background: var(--velvet-green, #003724);
+  border-color: #b0a36a;
+}
+
+.velvet-theme .quiz-progress li.wrong,
+.velvet-theme .result-marks span.wrong {
+  color: #f1dfc2;
+  background: var(--velvet-burgundy, #740008);
+  border-color: #ba926b;
+}
+
+.velvet-theme .feedback h3 {
+  color: #24513d;
+}
+
+.velvet-theme .feedback.mistake h3 {
+  color: #842c35;
+}
+
+.velvet-theme .feedback p {
+  color: #534a40;
+}
+
+.velvet-theme .quiz-actions {
+  background-color: var(--velvet-cream, #e6d4b8);
+  background-image: var(--velvet-cloth-cream);
+  background-size: cover;
+  border-color: #b28c51;
+}
+
+/* Framed illustrations and the tree reference card. */
+.velvet-theme .postcard {
+  color: #422b2a;
+  border-color: #d7c094;
+  border-radius: 5px;
+  background-color: var(--velvet-cream, #e6d4b8);
+  background-image: var(--velvet-cloth-cream);
+  background-size: cover;
+  box-shadow: 0 0 0 1px #ae894d, 4px 7px 16px #00000038;
+}
+
+.velvet-theme .postcard::before {
+  border-color: #ab864b99;
+}
+
+/* The quiz's old adhesive strip belongs to the paper edition only. */
+.velvet-theme figure.postcard::before {
+  display: none;
+}
+
+.velvet-theme .postcard figcaption {
+  color: #65513e;
+}
+
+.velvet-theme .postcard-picture,
+.velvet-theme .postcard img {
+  background: #d8c9a9;
+}
+
+.velvet-theme .hero-postcard > svg,
+.velvet-theme .sample-column .postcard > svg,
+.velvet-theme #sample-dialog .postcard > svg {
+  background: var(--velvet-bg-green);
+  background-size: cover;
+  background-position: center;
+}
+
+.velvet-theme .piece {
+  color: #3e3028;
+  background: #f4e6c659;
+  border-color: #ab8e5a75;
+  border-radius: 7px;
+}
+
+.velvet-theme .piece.selected {
+  background: #e3cf9d;
+  outline-color: #8c6633;
+  box-shadow: inset 0 0 0 1px #f5dfaa;
+}
+
+.velvet-theme .target.hint {
+  background: #ebc77426;
+  outline-color: #e4be6d;
+}
+
+.velvet-theme .target::after {
+  border-color: #d1be9466;
+}
+
+.velvet-theme .parts-column #feedback,
+.velvet-theme #parts-heading #progress {
+  color: #665443;
+}
+
+.velvet-theme .parts-column .text-button {
+  color: #6b2b30;
+}
+
+/* The frost renderer remains untouched; only its frame and furniture change. */
+.velvet-theme .glass,
+.velvet-theme .preview-window {
+  border-color: #bea26c;
+  box-shadow: 0 0 0 1px #ead5a7, 0 8px 20px #0000003b,
+    inset 0 0 0 2px #f7e9cb;
+}
+
+.velvet-theme .glass-shine {
+  box-shadow: inset 0 0 20px #f4e8ce40, inset 2px 2px 3px #fff9eb7d;
+}
+
+.velvet-theme .preview-window > span {
+  color: #f2e5c9;
+  text-shadow: 0 2px 5px #102633;
+}
+
+.velvet-theme .window-footer {
+  color: #eddbb6;
+  background: var(--velvet-navy, #04172f);
+  background-image: var(--velvet-bg-blue);
+  background-size: cover;
+  background-position: center;
+  border-color: #b38d4b80;
+  border-radius: 13px;
+  box-shadow: inset 0 0 0 1px #c9a25c26;
+}
+
+.velvet-theme .window-footer .text-button,
+.velvet-theme .progress-wrap > span {
+  color: #eedfbe;
+}
+
+/* Separate table application. Do not alter .portrait-stage's transform,
+   dimensions, SVG viewBox, food hit surfaces, or gesture offsets. */
+.velvet-theme .portrait-stage {
+  background-color: var(--velvet-navy, #04172f);
+  background-image: var(--velvet-bg-blue);
+  background-size: cover;
+  background-position: center;
+}
+
+.velvet-theme .exhibition-name {
+  color: #dfc28a;
+}
+
+.velvet-theme .table-toolbar .text-button,
+.velvet-theme .edit-tools {
+  color: #eddbb9;
+  border-color: #b58d5170;
+  background-color: var(--velvet-green, #003724);
+  background-image: var(--velvet-bg-green);
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 1px #d2b78021;
+}
+
+.velvet-theme .edit-tools > span {
+  color: #f0dfbb;
+}
+
+.velvet-theme .item-actions .tool-button {
+  color: #eddbb9;
+  border-color: #b9975d91;
+  background: #051c1c35;
+}
+
+.velvet-theme .palette-tabs button {
+  color: #6b5140;
+}
+
+.velvet-theme .palette-tabs button[aria-selected=true] {
+  color: #f1e1bf;
+  background-color: var(--velvet-green, #003724);
+  background-image: var(--velvet-bg-green);
+  background-size: cover;
+  background-position: center;
+  box-shadow: inset 0 0 0 1px #c4a365;
+}
+
+.velvet-theme #placed-count,
+.velvet-theme .page-controls > span {
+  color: #705c42;
+}
+
+.velvet-theme .food-card,
+.velvet-theme .cloth-card {
+  color: #49382c;
+  border-color: #ad8d5466;
+  border-radius: 8px;
+  background-color: #e6d4b8;
+  background-image: var(--velvet-cloth-cream);
+  background-size: cover;
+  background-position: center;
+  box-shadow: inset 0 0 0 1px #f6e8cb45;
+}
+
+.velvet-theme .food-card.selected,
+.velvet-theme .cloth-card.selected {
+  outline-color: #8e6632;
+  border-color: #b79351;
+  box-shadow: inset 0 0 0 1px #f5dda6;
+}
+
+.velvet-theme .food-card.is-placed {
+  opacity: .48;
+}
+
+.velvet-theme .page-controls .tool-button {
+  color: #643139;
+  border-color: #ad8d5473;
+  background: #f0dfbc40;
+}
+
+.velvet-theme .placed-food .selection-ring {
+  stroke: #f0ce83;
+}
+
+.velvet-theme .celebration p {
+  color: #64513f;
+}

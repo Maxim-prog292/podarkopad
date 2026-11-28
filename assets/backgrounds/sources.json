@@ -1,0 +1,25 @@
+{
+  "generator": "built-in image_gen",
+  "background_id": "gifts",
+  "name": "Подаркопад · Двор зимней почты",
+  "master": "Фоны_исходники/gifts.png",
+  "source_size": [
+    1672,
+    941
+  ],
+  "source_sha256": "2cdcf060b488f3eec8cb9f023e76ecf982d247a67f66cd883d3f9895b76b4afb",
+  "files": [
+    {
+      "file": "theme.webp",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 137928,
+      "sha256": "cece277a42773ea9d6aaed76630cfee0b559269f94c579f18174a924af5a73e4",
+      "source_sha256": "2cdcf060b488f3eec8cb9f023e76ecf982d247a67f66cd883d3f9895b76b4afb",
+      "source_master": "Фоны_исходники/gifts.png",
+      "prompt_ref": "Background_генерация.json#gifts"
+    }
+  ]
+}

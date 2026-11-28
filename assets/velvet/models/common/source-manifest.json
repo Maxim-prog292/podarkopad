@@ -1,0 +1,110 @@
+{
+  "source_collection": "RMI_Velvet_Interactive_Complete v02",
+  "app": "podarkopad-main",
+  "assets": [
+    {
+      "id": "N01",
+      "state": "assembled",
+      "file": "assets/velvet/models/common/N01_assembled.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N01/PNG/N01_assembled.png",
+      "source_sha256": "070b36b347872a1a7c74aa7efbb1e9e5e3d761625d1cbd5eff04c9d12df44459",
+      "dimensions": [
+        512,
+        256
+      ],
+      "bytes": 26486,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "N01",
+      "state": "back",
+      "file": "assets/velvet/models/common/N01_back.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N01/PNG/N01_back.png",
+      "source_sha256": "82c1d998d2cecfcac74c810cc80caa92d4f76e5a0c7b5d63356265ea4281367c",
+      "dimensions": [
+        512,
+        256
+      ],
+      "bytes": 17482,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "N01",
+      "state": "front_rim",
+      "file": "assets/velvet/models/common/N01_front_rim.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N01/PNG/N01_front_rim.png",
+      "source_sha256": "33f89b8f5260ec59ebbe09efb785593df5c799a46bad94b620b7a0bcd1bc4313",
+      "dimensions": [
+        512,
+        256
+      ],
+      "bytes": 20948,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "A02",
+      "state": "front",
+      "file": "assets/velvet/models/common/A02_front.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A02/PNG/A02_front.png",
+      "source_sha256": "3f7450105e6ce1b44b83a23253dc1db6b0ffc3a57f21aea303b4667b5aafbc32",
+      "dimensions": [
+        465,
+        512
+      ],
+      "bytes": 36446,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "A02",
+      "state": "angle_left",
+      "file": "assets/velvet/models/common/A02_angle_left.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A02/PNG/A02_angle_left.png",
+      "source_sha256": "37b45ccb0c336eecca595c6c716502fd1d70caa8194bb355f744be6b130e274f",
+      "dimensions": [
+        465,
+        512
+      ],
+      "bytes": 40298,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "A02",
+      "state": "angle_right",
+      "file": "assets/velvet/models/common/A02_angle_right.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A02/PNG/A02_angle_right.png",
+      "source_sha256": "83728d538b8dfd199434ad8fb4fc034d2bd2c068ec8693b345b4d25b5a30673a",
+      "dimensions": [
+        465,
+        512
+      ],
+      "bytes": 36152,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "A01",
+      "state": "danger_cross",
+      "file": "assets/velvet/models/common/A01_danger_cross.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A01/PNG/A01_danger_cross.png",
+      "source_sha256": "68b85f9fddd48d2eb6141068ba572ce239716021dc4bf61070ce65d32b0f131c",
+      "dimensions": [
+        465,
+        512
+      ],
+      "bytes": 39070,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "A01",
+      "state": "bonus_star",
+      "file": "assets/velvet/models/common/A01_bonus_star.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A01/PNG/A01_bonus_star.png",
+      "source_sha256": "2dd96c0ccaa54b3df129c401350755bc37c3759ba84871a8a670ddb085f97aa9",
+      "dimensions": [
+        465,
+        512
+      ],
+      "bytes": 49228,
+      "crop": "none; full common canvas retained"
+    }
+  ]
+}

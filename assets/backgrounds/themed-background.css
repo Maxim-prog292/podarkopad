@@ -1,0 +1,29 @@
+/* One generated velvet scene per app. Pure background paint: no hit surface. */
+:root{
+  --rmi-themed-background:url("theme.webp?v=cece277a42");
+  --rmi-themed-shade:linear-gradient(180deg,rgba(2,10,22,.08),rgba(2,10,22,.04) 45%,rgba(2,10,22,.10));
+}
+body.velvet-theme,
+.velvet-theme [data-paper-scene]{
+  background-color:#071a2b;
+  background-image:var(--rmi-themed-shade),var(--rmi-themed-background);
+  background-position:center center;
+  background-size:cover;
+  background-repeat:no-repeat;
+}
+/* The illustrated scene replaces only the repeated corner firs.
+   The native Blender moon and the live snow pool remain independent. */
+.velvet-theme .velvet-fir-left,
+.velvet-theme .velvet-fir-right{display:none}
+/* Keep the snowy foreground in frame on tall or very wide display shapes. */
+@media(max-aspect-ratio:4/5),(min-aspect-ratio:2/1){
+  body.velvet-theme,
+  .velvet-theme [data-paper-scene]{background-position:center bottom}
+}
+
+/* A soft reading shade belongs to welcome screens only; play fields stay open. */
+body.velvet-theme:has(#welcome:not([hidden])),
+.velvet-theme:has(#welcome:not([hidden])) [data-paper-scene]{
+  background-image:linear-gradient(90deg,rgba(2,10,22,.70),rgba(2,10,22,.52) 14%,rgba(2,10,22,.16) 38%,rgba(2,10,22,.06) 60%,rgba(2,10,22,.32)),var(--rmi-themed-shade),var(--rmi-themed-background);
+}
+.velvet-theme .art-note{text-shadow:0 2px 6px #031123,0 1px 2px #031123}

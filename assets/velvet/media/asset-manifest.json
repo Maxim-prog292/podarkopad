@@ -1,0 +1,282 @@
+[
+  {
+    "asset": "bg-blue.webp",
+    "source": "Velvet_Backgrounds_30/PNG/02_Midnight_Blue/04_Twin_Edge_16x9.png",
+    "size": [
+      1600,
+      900
+    ],
+    "bytes": 17170,
+    "source_sha256": "1a913a97119d2eefc3de0cf372d2540a1220c6d0b127eb3693b2fd3d4fb7b148"
+  },
+  {
+    "asset": "bg-blue-portrait.webp",
+    "source": "Velvet_Backgrounds_30/PNG/02_Midnight_Blue/04_Twin_Edge_9x16.png",
+    "size": [
+      900,
+      1600
+    ],
+    "bytes": 26152,
+    "source_sha256": "429f7c5f72ab8365d1b0483ecbbb12b01a84044900b8a5af38fd3078a449670d"
+  },
+  {
+    "asset": "cloth-blue.webp",
+    "source": "Velvet_Backgrounds_30/PNG/02_Midnight_Blue/04_Twin_Edge_16x9.png",
+    "size": [
+      384,
+      384
+    ],
+    "bytes": 2356,
+    "source_sha256": "1a913a97119d2eefc3de0cf372d2540a1220c6d0b127eb3693b2fd3d4fb7b148"
+  },
+  {
+    "asset": "bg-green.webp",
+    "source": "Velvet_Backgrounds_30/PNG/01_Forest_Green/04_Twin_Edge_16x9.png",
+    "size": [
+      1600,
+      900
+    ],
+    "bytes": 35184,
+    "source_sha256": "6a35563088a664672b72dca20640cd47cce62f78c2bc3540e184e1589e63a144"
+  },
+  {
+    "asset": "bg-green-portrait.webp",
+    "source": "Velvet_Backgrounds_30/PNG/01_Forest_Green/04_Twin_Edge_9x16.png",
+    "size": [
+      900,
+      1600
+    ],
+    "bytes": 45632,
+    "source_sha256": "22d7f2d32c5e1a5ec31ba12afc7cfc7c6d708a3992b9c471c74b54c818e13c14"
+  },
+  {
+    "asset": "cloth-green.webp",
+    "source": "Velvet_Backgrounds_30/PNG/01_Forest_Green/04_Twin_Edge_16x9.png",
+    "size": [
+      384,
+      384
+    ],
+    "bytes": 3498,
+    "source_sha256": "6a35563088a664672b72dca20640cd47cce62f78c2bc3540e184e1589e63a144"
+  },
+  {
+    "asset": "bg-burgundy.webp",
+    "source": "Velvet_Backgrounds_30/PNG/03_Burgundy_740008/04_Twin_Edge_16x9.png",
+    "size": [
+      1600,
+      900
+    ],
+    "bytes": 35392,
+    "source_sha256": "8a5d4a0b62f3f4f07868b2645a1d68a2d3672c1d43c8c818b02d0215bf86778a"
+  },
+  {
+    "asset": "cloth-burgundy.webp",
+    "source": "Velvet_Backgrounds_30/PNG/03_Burgundy_740008/04_Twin_Edge_16x9.png",
+    "size": [
+      384,
+      384
+    ],
+    "bytes": 4422,
+    "source_sha256": "8a5d4a0b62f3f4f07868b2645a1d68a2d3672c1d43c8c818b02d0215bf86778a"
+  },
+  {
+    "asset": "panel-square.webp",
+    "source": "Velvet_Plates_2K/PNG/02_Square_2K.png",
+    "size": [
+      768,
+      768
+    ],
+    "bytes": 153748,
+    "source_sha256": "88a12b769166b23c9defbb012b04168d979d3c2fcc2464cd5e40beb54c8d12a4"
+  },
+  {
+    "asset": "panel-capsule.webp",
+    "source": "Velvet_Plates_2K/PNG/01_Capsule_2K.png",
+    "size": [
+      768,
+      236
+    ],
+    "bytes": 48218,
+    "source_sha256": "48822408582a23d77485021a6b04fb292dced5cf322a45d92c1b74ad096495cc"
+  },
+  {
+    "asset": "panel-ornate.webp",
+    "source": "Velvet_Plates_2K/PNG/03_Ornate_2K.png",
+    "size": [
+      768,
+      219
+    ],
+    "bytes": 45028,
+    "source_sha256": "c02ca7e1a75a0aec44d9ded738a2928ec86742bcff3b44b938aac64cb916213f"
+  },
+  {
+    "asset": "cloth-cream.webp",
+    "source": "Velvet_Plates_2K/PNG/02_Square_2K.png",
+    "size": [
+      384,
+      384
+    ],
+    "bytes": 3084,
+    "source_sha256": "88a12b769166b23c9defbb012b04168d979d3c2fcc2464cd5e40beb54c8d12a4"
+  },
+  {
+    "asset": "ribbon.webp",
+    "source": "Velvet_New_Objects_v1/PNG/05_Burgundy_Ribbon_Banner.png",
+    "size": [
+      900,
+      241
+    ],
+    "bytes": 34180,
+    "source_sha256": "2992f53ae38bbf617cbabeae7d0a1e29b85427153bd25afc26d0edb5ae6272ca"
+  },
+  {
+    "asset": "gift.webp",
+    "source": "Velvet_3D_Mockup_Pack_v2/PNG/24_main.png",
+    "size": [
+      562,
+      640
+    ],
+    "bytes": 97994,
+    "source_sha256": "7c1fb86d22023abfc945ee94d0cfb7e0863cbe07cba6843637c239f917cc5d1d"
+  },
+  {
+    "asset": "gifts.webp",
+    "source": "Velvet_3D_Mockup_Pack_v2/PNG/25_main.png",
+    "size": [
+      633,
+      768
+    ],
+    "bytes": 117550,
+    "source_sha256": "e0cc407511cd423e4ee6e756e5809d10359a1856978d553258c22c738cdcfb27"
+  },
+  {
+    "asset": "tree.webp",
+    "source": "RMI_Tree_3_Variants/PNG/01_Tree_Star.png",
+    "size": [
+      613,
+      800
+    ],
+    "bytes": 87202,
+    "source_sha256": "631f9a885174917af7e4f072e17026ee3fb5548d5cc805b8670b5769824e55c0"
+  },
+  {
+    "asset": "tree-plain.webp",
+    "source": "RMI_Tree_3_Variants/PNG/03_Tree_Plain.png",
+    "size": [
+      694,
+      800
+    ],
+    "bytes": 102836,
+    "source_sha256": "37919f6cec8e6049b112854dd725a123d914d3dc8bf41b15d555f1847f11480c"
+  },
+  {
+    "asset": "tree-snow.webp",
+    "source": "RMI_Tree_3_Variants/PNG/02_Tree_Snow_Cap.png",
+    "size": [
+      550,
+      640
+    ],
+    "bytes": 65304,
+    "source_sha256": "c2a57920e6a15f3f6e8edc33695fa0135712ec34f8f691b8c06d0c704ddfc2a5"
+  },
+  {
+    "asset": "snowflake.webp",
+    "source": "Velvet_3D_Mockup_Pack_v2/PNG/10_main.png",
+    "size": [
+      284,
+      320
+    ],
+    "bytes": 21316,
+    "source_sha256": "6f41e3d5ffab98803caac405e4245155c909018a4a200f3214150b74fbd24cd3"
+  },
+  {
+    "asset": "star.webp",
+    "source": "Velvet_3D_Mockup_Pack_v2/PNG/02_main.png",
+    "size": [
+      320,
+      306
+    ],
+    "bytes": 20514,
+    "source_sha256": "eeefbc4db40c9467e214e769ee9d46216830e3e12d9c56ebe7d00c7423d19fa3"
+  },
+  {
+    "asset": "gold-star.webp",
+    "source": "Бархатный_пак_элементов/00_Общий_декор/Звезда_золотистая.png",
+    "size": [
+      314,
+      320
+    ],
+    "bytes": 39712,
+    "source_sha256": "b9e7acb08ecb75040c73f3142d3cca2b51271c88d7869389021b620f4fea1c32"
+  },
+  {
+    "asset": "ball.webp",
+    "source": "Velvet_3D_Mockup_Pack_v2/PNG/30_main.png",
+    "size": [
+      318,
+      384
+    ],
+    "bytes": 27612,
+    "source_sha256": "50e2b08bdc59a6b55c7d45d30afa87a4811f3f485e8ff64a64d7adb735ce1706"
+  },
+  {
+    "asset": "floral-ball.webp",
+    "source": "Velvet_New_Objects_v1/PNG/01_Floral_Christmas_Ball.png",
+    "size": [
+      316,
+      384
+    ],
+    "bytes": 18094,
+    "source_sha256": "4c15a3fcdd6f8ef14c32fe39a95bbf2087806c25714175a6c94e41988f6069ad"
+  },
+  {
+    "asset": "fir.webp",
+    "source": "Fir_Reference_Rebuild/PNG/26_main.png",
+    "size": [
+      474,
+      512
+    ],
+    "bytes": 33810,
+    "source_sha256": "73c3be6a87f0d7f87b540b4f4026a3cde82ee0c6c973b4c201c8c6bea9090acd"
+  },
+  {
+    "asset": "sprig.webp",
+    "source": "Бархатный_пак_элементов/00_Общий_декор/Хвойная_ветка.png",
+    "size": [
+      406,
+      425
+    ],
+    "bytes": 56194,
+    "source_sha256": "7c2b7985de76fbeb68561083ce34c90af190b6664343e466905bbf130bed01ed"
+  },
+  {
+    "asset": "snowbank.webp",
+    "source": "RMI_Snowbanks_3_Variants/PNG/02_Snowbank_Low.png",
+    "size": [
+      1100,
+      199
+    ],
+    "bytes": 41878,
+    "source_sha256": "9455883b34da26c20c78ecd2db3c81d25733393fd635289c9b80485b7cb2a7e9"
+  },
+  {
+    "asset": "calendar.webp",
+    "source": "Бархатный_пак_элементов/00_Общий_декор/Календарный_лист_без_надписи.png",
+    "size": [
+      378,
+      437
+    ],
+    "bytes": 58400,
+    "source_sha256": "53f2be46715526c6be9598e5b0ab7a9b23feede051349fcf4a6ce1a2dc43cd0a"
+  },
+  {
+    "asset": "bow.webp",
+    "source": "Бархатный_пак_элементов/00_Общий_декор/Бант_бордовый.png",
+    "size": [
+      384,
+      364
+    ],
+    "bytes": 52100,
+    "source_sha256": "269140f755dee6af8ed2d9d8178a6d0844b6b7367d7a0f0a36b83c2374e86a9e"
+  }
+]

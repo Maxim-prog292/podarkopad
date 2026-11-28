@@ -1,0 +1,27 @@
+[
+  {
+    "file": "december-antique-medium.ttf",
+    "source": "/Users/maksimmagomedov/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/December-Antique-Family-v082/fonts/DecemberAntique-Medium-v082.ttf",
+    "sha256": "324ca6bfbd774946c51f3fec2259289e55860d4cec766e52baddf8f64b8488a8"
+  },
+  {
+    "file": "december-antique-bold.ttf",
+    "source": "/Users/maksimmagomedov/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/December-Antique-Family-v082/fonts/DecemberAntique-Bold-v082.ttf",
+    "sha256": "a123899ae3df617d8dd2bd08ad0c08cf0492720dba8912e41b8ff022f13f8c88"
+  },
+  {
+    "file": "december-classic.ttf",
+    "source": "/Users/maksimmagomedov/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/December-Classic-Family-v04/fonts/DecemberClassic-Regular-v04.ttf",
+    "sha256": "05fc7d132e0a5760eb7958f328a44c6f96c58eac9756a057df3258e7f23881b7"
+  },
+  {
+    "file": "december-classic-semibold.ttf",
+    "source": "/Users/maksimmagomedov/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/December-Classic-Family-v04/fonts/DecemberClassic-Semibold-v04.ttf",
+    "sha256": "8682b43e42012be9510c0001e5c5ed4ddc795df70fec8d7f5b4295241172a888"
+  },
+  {
+    "file": "december-handwritten.woff2",
+    "source": "/Users/maksimmagomedov/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/December-Handwritten-1.0/web/DecemberHandwritten-Medium.woff2",
+    "sha256": "3d4678b697bc9108562ef00d6fda6f7daf9acbbd854eea4f8468d21601d14bc8"
+  }
+]

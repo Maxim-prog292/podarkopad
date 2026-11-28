@@ -1,0 +1,68 @@
+{
+  "collection": "RMI_Velvet_UI_Extras_v01",
+  "assets": [
+    {
+      "id": "U01",
+      "state": "idle",
+      "symbol": "paper-cup",
+      "file": "U01_trophy.webp",
+      "size": [
+        512,
+        512
+      ],
+      "alpha_bounds": [
+        39,
+        47,
+        473,
+        462
+      ],
+      "bytes": 25188,
+      "sha256": "ccb7b64213a108a99cac78347b8686c861d2a5b86d58e658015357b74d0df9d3",
+      "source_blend": "RMI_Velvet_UI_Extras_v01/Blender/U01_trophy.blend",
+      "source_sha256": "0762dcc2b408d58cd7e451bffda09a967708dd7e3055ccd3ce5fd1b151643f9c",
+      "source_png": "RMI_Velvet_UI_Extras_v01/PNG/U01_trophy.png"
+    },
+    {
+      "id": "U02",
+      "state": "idle",
+      "symbol": "paper-hourglass",
+      "file": "U02_hourglass.webp",
+      "size": [
+        512,
+        512
+      ],
+      "alpha_bounds": [
+        133,
+        42,
+        379,
+        470
+      ],
+      "bytes": 25180,
+      "sha256": "310ee1e0c5011b2acd821367e4a08b411b62ea0de165c4f5fd8c64c7422f0584",
+      "source_blend": "RMI_Velvet_UI_Extras_v01/Blender/U02_hourglass.blend",
+      "source_sha256": "00800c10e5016e74a52855c2c4dde5455bea3998c3c54eea02bc89b176523d34",
+      "source_png": "RMI_Velvet_UI_Extras_v01/PNG/U02_hourglass.png"
+    },
+    {
+      "id": "U03",
+      "state": "idle",
+      "symbol": "paper-moon",
+      "file": "U03_moon.webp",
+      "size": [
+        512,
+        512
+      ],
+      "alpha_bounds": [
+        146,
+        44,
+        366,
+        469
+      ],
+      "bytes": 14054,
+      "sha256": "cf223fddcd5461b8d8e663b3b31aca2b69f9124be09557d090a70044f8cac394",
+      "source_blend": "RMI_Velvet_UI_Extras_v01/Blender/U03_crescent.blend",
+      "source_sha256": "6f195e90e9ea22e96eca69316761af0c952e503166c8ab3888cd88c06539d6e5",
+      "source_png": "RMI_Velvet_UI_Extras_v01/PNG/U03_crescent.png"
+    }
+  ]
+}
